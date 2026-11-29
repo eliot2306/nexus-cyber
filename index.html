@@ -128,65 +128,9 @@
 
 
 </section>
-
-<!-- PASSWORD CHECKER -->
-<section class="checker-tool">
-
-    <div class="tool-heading">
-        <span class="tool-tag">NEXUS // SECURITY TOOL 02</span>
-        <h2>PASSWORD CHECKER</h2>
-        <p>Analyze password strength locally.</p>
-    </div>
-
-    <div class="checker-box">
-
-        <label for="checker-input">ENTER A TEST PASSWORD</label>
-
-        <div class="checker-input-row">
-            <input
-                type="password"
-                id="checker-input"
-                placeholder="Enter a password..."
-                autocomplete="off"
-            >
-
-            <button type="button" id="toggle-password">
-                SHOW
-            </button>
-        </div>
-
-        <div class="checker-strength">
-            <div class="checker-bar">
-                <div id="checker-fill"></div>
-            </div>
-
-            <span id="checker-status">WAITING...</span>
-        </div>
-
-        <div class="checker-score">
-            SECURITY SCORE: <span id="checker-score">0</span>/100
-        </div>
-
-    </div>
-
-    <div class="checker-details">
-
-        <h3>SECURITY REQUIREMENTS</h3>
-
-        <p id="check-length">○ At least 12 characters</p>
-        <p id="check-upper">○ Uppercase letters (A-Z)</p>
-        <p id="check-lower">○ Lowercase letters (a-z)</p>
-        <p id="check-number">○ Numbers (0-9)</p>
-        <p id="check-symbol">○ Special characters (!@#$)</p>
-
-    </div>
-
-    <div id="checker-advice">
-        Enter a test password to begin.
-    </div>
-
-</section>
-
+<button type="button" id="toggle-password">
+    SHOW
+</button>
 <!-- DASHBOARD -->
 <section class="dashboard">
 
