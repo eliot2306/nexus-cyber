@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEXUS | Cyber Terminal</title>
+
+    <!-- Importation du CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">NEXUS<span>_</span></div>
+
+        <div class="system-status">
+            <span class="online-dot"></span>
+            SYSTEM ONLINE
+        </div>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+
+        <section class="hero">
+            <h1>CYBER TERMINAL</h1>
+            <p>Welcome to NEXUS security environment.</p>
+        </section>
+
+        <!-- TERMINAL -->
+        <section class="terminal-box">
+
+            <div class="terminal-header">
+                <span>ROOT@NEXUS:~</span>
+                <span>LOCAL ENVIRONMENT</span>
+            </div>
+
+            <div id="terminal" class="terminal">
+
+                <p>NEXUS OS v1.0 initialized...</p>
+                <p>Security environment loaded.</p>
+                <p>Type <span class="highlight">help</span> to see commands.</p>
+
+            </div>
+
+            <div class="terminal-input">
+
+                <span>root@nexus:~$</span>
+
+                <input
+                    type="text"
+                    id="command"
+                    placeholder="Enter command..."
+                    autocomplete="off"
+                >
+
+                <button id="run-button">RUN</button>
+
+            </div>
+
+        </section>
+</section>
+
+<!-- PASSWORD GENERATOR -->
+<section class="password-tool">
+
+
+<div class="tool-heading">
+    <span class="tool-tag">NEXUS // SECURITY TOOL</span>
+    <h2>PASSWORD GENERATOR</h2>
+    <p>Generate secure random passwords locally.</p>
+</div>
+
+<div class="password-box">
+    <label for="password-output">GENERATED PASSWORD</label>
+
+    <div class="password-result">
+        <input type="text" id="password-output"
+               placeholder="Your password will appear here..."
+               readonly autocomplete="off">
+
+        <button id="copy-password" type="button">COPY</button>
+    </div>
+
+    <div class="strength-container">
+        <div class="strength-bar">
+            <div id="strength-fill"></div>
+        </div>
+        <span id="strength-text">WAITING...</span>
+    </div>
+</div>
+
+<div class="password-settings">
+
+    <div class="setting">
+        <label for="password-length">PASSWORD LENGTH</label>
+        <div class="length-control">
+            <input type="range" id="password-length"
+                   min="8" max="64" value="20">
+            <span id="length-value">20</span>
+        </div>
+    </div>
+
+    <div class="setting">
+        <label>CHARACTER TYPES</label>
+        <div class="checkbox-list">
+            <label><input type="checkbox" id="uppercase" checked> Uppercase (A-Z)</label>
+            <label><input type="checkbox" id="lowercase" checked> Lowercase (a-z)</label>
+            <label><input type="checkbox" id="numbers" checked> Numbers (0-9)</label>
+            <label><input type="checkbox" id="symbols" checked> Symbols (!@#$...)</label>
+        </div>
+    </div>
+
+</div>
+
+<button id="generate-password" class="generate-button" type="button">
+    GENERATE PASSWORD
+</button>
+
+<p id="password-message" class="password-message">
+    Ready to generate.
+</p>
+
+
+</section>
+
+<!-- DASHBOARD -->
+<section class="dashboard">
+
+            <div class="card">
+                <h3>01 // TERMINAL</h3>
+                <p>Interactive command interface.</p>
+            </div>
+
+            <div class="card">
+                <h3>02 // SECURITY</h3>
+                <p>Cybersecurity training.</p>
+            </div>
+
+            <div class="card">
+                <h3>03 // MISSIONS</h3>
+                <p>Complete CTF challenges.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        NEXUS CYBER TERMINAL © 2026
+        <p>Educational cybersecurity project.</p>
+    </footer>
+
+    <!-- Importation du JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
